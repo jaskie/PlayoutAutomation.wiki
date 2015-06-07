@@ -2,6 +2,6 @@
 
 ## Page list
 * [Concepts] - introduction to system architecture
-* [Installation]
+* (Installation)
 * [Configuration]
 
