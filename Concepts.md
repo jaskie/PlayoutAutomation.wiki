@@ -1,7 +1,21 @@
 # Concepts
-The following paragraphs introduces vocabulary used in application usage. It also attempts to conform to code object naming.
+## Application purpose
+The project is intended to merge some components required to build complete television broadcast playout automation in wide range of applications - from simple, occasionally launched channels for few day broadcast, to fully redundant multi-channel facilities. The main aforementioned components are:
 
-## Event
+### Software
+* [CasparCG], which is multi-layer, multi-channel clip player, video and audio mixer, and broadcast character generator. In facts, it's feature list is much wider than used in this particular project. Although, due to some missing features required in this project, we use our own [fork](https://github.com/jaskie/Server).
+* [FFmpeg](http://ffmpeg.org/), in this application used to check and encode ingest files to selected broadcast format. It also used to check file properties, and measure media loudness according to EBU R.128 specification.
+* [MediaInfo](https://mediaarea.net/pl/MediaInfo), allows application to read timecode and durations from MXF files, where FFmpeg is helpless.
+* [MySQL](http://dev.mysql.com/) provides application persistence layer with replication capability.
+* Microsoft .NET platform and Visual Studio are solid foundations that makes development much easier.
+
+### Hardware specific to the project
+* Blackmagic Design [Decklink](https://www.blackmagicdesign.com/products/decklink) as audio/video input/output devices.
+* Blackmagic Design [H.264 Pro Recorder](https://www.blackmagicdesign.com/products/h264prorecorder), which allows fast and easy ingest from tape (the 10.x driver finally support interlaced files), using its *Media Express* application.
+
+## Application objects
+The following paragraphs introduces most important objects used in application. It also conforms to code object naming.
+### Event
 `Event` is main component of playout rundown. In fact, rundown is also `Event`. `Event`s can be of one of these types:
 * Rundown (also nested),
 * Clip - clip movie, to play it from file in server's media directory,
@@ -20,7 +34,7 @@ Every `Event` have its duration. At simplest case, duration is the movie length.
 
 Every `Event` can be easily disabled (to be omitted in rundown) or be a "hold" `Event`, which - when triggered - will pause rundown execution (last frame of previous event will be displayed in still, unless it is a live event - live will continue).
 
-## Directory
+### Directory
 Directories contains files (in case of this application called `Media`). There are several types of media directory:
 * Server directory, from which clips are available directly to play,
 * Archive directory, where unnecessary clips can be archived and easily retrieved,
@@ -30,10 +44,10 @@ Typical TV channel (in code named `Engine`) can have two server directories (and
 
 Server and archive directories persists its content in database (to preserve metadata).
 
-## Media
+### Media
 At least as important as event, `Media` is main component of directory. `Media` can be movie, still or Flash animation. Media can be linked to `Event`s. `Media` distinguishes by GUID, which is the same for the same file content, regardless where the `Media` directory is. So same GUID's `Media` can exist on both server directories and on archive directory.
 
-## Engine
+### Engine
 Mentioned earlier, `Engine` is in fact rundown executor. It is intended to service single TV channel and have assigned required resources. It's the core of application.
 
 
