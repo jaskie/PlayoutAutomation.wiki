@@ -7,7 +7,7 @@ Because it's the video player, you have to get, install and configure it. Refer 
 # MySQL
 MySQL currently is the only database engine supported by this project. Get it from their [site](http://dev.mysql.com/downloads/mysql/). You have to install server itself and MySql Workbench for configuration tasks.
 
-# Client application
+# Client application - TVPlay.exe
 At present stage, there are no installer or even binaries. You have to build application by yourself. But it's not too complex.
 
 ## Install Visual Studio
