@@ -3,7 +3,7 @@ It is relatively complex, because there are no setup program or even dialogs and
 Dont't hesitate to contact me until this.
 
 ## I/O planning
-If you want to setup a playout, you probably know, how many video input and output lines are required. Important, and specific to this playout concept is to have exactly two video outputs for every running channel. These are Program (PGM) and Preview (PRV). PGM is the main video output, PRV also plays everything in rundown simultaneously, but also allows to preview, check and trim clips that are ready to play. PRV can also act as Preset (PST) and display first frame of next clip ready to play.
+If you want to setup a playout, you probably know how many video input and output lines are required. Important, and specific to this playout concept is to have exactly two video outputs for every running channel. These are Program (PGM) and Preview (PRV). PGM is the main video output, PRV also plays everything in rundown simultaneously, but also allows to preview, check and trim clips that are ready to play. PRV can also act as Preset (PST) and display first frame of next clip ready to play.
 
 If you plan to use live inputs, keep in mind that single input can be opened only once and must be serviced by the same instance of [CasparCG] as output. So, to play live on both - PGM and PRV (as it is required for full redundancy), you will need also 2 inputs. Among [Decklink] cards, currently only Extreme series are able to use input and output simultaneously. With all the other types you are required to have separate card instance for input and output (assuming that Decklink Duo is two-instance card). You shouldn't consider using one Decklink card with internal keying enabled as it's not intended to this purpose.
 
