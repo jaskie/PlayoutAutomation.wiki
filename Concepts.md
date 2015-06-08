@@ -48,7 +48,7 @@ Server and archive directories persists its content in database (to preserve met
 At least as important as event, `Media` is main component of directory. `Media` can be movie, still or Flash animation. Media can be linked to `Event`s. `Media` distinguishes by GUID, which is the same for the same file content, regardless where the `Media` directory is. So same GUID's `Media` can exist on both server directories and on archive directory.
 
 ### Engine
-Mentioned earlier, `Engine` is in fact rundown executor. It is intended to service single TV channel and have assigned required resources. It's the core of application.
+Mentioned earlier, `Engine` is in fact rundown executor. It is intended to service single TV channel and have assigned required resources. It's the core of application, and there can be several engines running in the same application.
 
 
 [CasparCG]: http://www.casparcg.com
