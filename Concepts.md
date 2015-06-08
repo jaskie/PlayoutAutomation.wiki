@@ -1,4 +1,3 @@
-# Concepts
 ## Application purpose
 The project is intended to merge some components required to build complete television broadcast playout automation in wide range of applications - from simple, occasionally launched channels for few day broadcast, to fully redundant multi-channel facilities. The main aforementioned components are:
 
