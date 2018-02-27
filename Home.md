@@ -1,14 +1,14 @@
 # Main features 
 
 ## Architecture
-- multiple channels in one system, multiple clients to each channel (in development: limiting user's rights)
-- full system redundancy - two simultaneous outputs from separate machines, using its own copy of media files
+- multiple channels in one system, multiple clients to each channel
+- full system redundancy - two simultaneous outputs from separate machines, using its own copy of media files, database replication
 - preview from Newtek [NDI]&reg; sources (our [CasparCG fork] can be one) and bar audio level monitor
-- easy to use user interface optimized for continous usage
+- easy to use user interface optimized for continuous usage
 
 ## Rundowns
 - variety of rundown event types: movie, live, graphics, parametrized animations
-- rundown nesting (aka blocks) and grouping in containers
+- rundown nesting (blocks) and grouping in containers
 - event nesting (e.g. movie may contain graphics)
 - event-based GPI triggering to control: branding, parental control and information crawl
 - frame-accurate time calculations, clip trimming on various levels
@@ -17,7 +17,7 @@
 
 ## Ingest
 - from local watchfolders, remote shares and ftp's
-- [NEW] linear (tape) ingest with or without deck control using our [CasparCG fork] and a [Decklink] card
+- linear (tape) ingest with or without deck control using our [CasparCG fork] and a [Decklink] card
 - from Sony [XDCAM](http://en.wikipedia.org/wiki/XDCAM) decks, supports metadata and subclip ingest
 - partial movie playout (via media trimming or logical sub-clips)
 - extensive clip playout-related metadata
