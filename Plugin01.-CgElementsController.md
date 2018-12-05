@@ -21,7 +21,7 @@ Each CG element that is trigerred may be one of:
 # Plugin files
 The plugin consists of two files: `TVPlay\Plugins\TAS.Server.CgElementsController.dll` and its configuration `TVPlay\Configuration\CgElementsControllers.xml`.
 
-# The configuration
+# Configuration
 All plugin configuration is in the [`TVPlay\Configuration\CgElementsControllers.xml`](/jaskie/PlayoutAutomation/blob/develop/TVPlay/Configuration/CgElementsControllers.xml). There a some key settings that determines its work. First is `EngineName`, this must match actual engine name set up in `TVPlay.config.exe`, because the plugin can operate differently for multiple engines running on the machine.
 Elements and its names are self-explaining, but most important for operation is `Command`. This command will be executed on both (if you have redundant output) server channels. Let's look at the examples:
 * `PLAY CG3 EMPTY MIX 25` - this command will show empty (transparent) color, with 25-frames fade(-out) transition on CG3 layer (this is layer number 19).
