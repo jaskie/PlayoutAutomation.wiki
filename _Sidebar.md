@@ -1,4 +1,4 @@
-[Home](/jaskie/PlayoutAutomation/wiki)  
+[**Home**](/jaskie/PlayoutAutomation/wiki)  
 
 + [1. Concepts](/jaskie/PlayoutAutomation/wiki/1.-Concepts)  
 
@@ -8,6 +8,6 @@
 
 + [4. Redundancy](/jaskie/PlayoutAutomation/wiki/4.-Redundancy)  
 
-[Plugins](/jaskie/PlayoutAutomation/wiki/Plugins)  
+[**Plugins**](/jaskie/PlayoutAutomation/wiki/Plugins)  
 
 + [CgElementsController](/jaskie/PlayoutAutomation/wiki/Plugins.-1.-CgElementsController)  
