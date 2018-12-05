@@ -10,4 +10,4 @@
 
 [**Plugins**](/jaskie/PlayoutAutomation/wiki/Plugins)  
 
-+ [CgElementsController](/jaskie/PlayoutAutomation/wiki/Plugin01.-CgElementsController.md)  
++ [CgElementsController](/jaskie/PlayoutAutomation/wiki/Plugin01.-CgElementsController)  
