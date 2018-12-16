@@ -10,4 +10,6 @@
 
 [**Plugins**](/jaskie/PlayoutAutomation/wiki/Plugins)  
 
-+ [CgElementsController](/jaskie/PlayoutAutomation/wiki/Plugin01.-CgElementsController)  
++ [CgElementsController](/jaskie/PlayoutAutomation/wiki/Plugin-01.-CgElementsController)  
+
++ [NowPlayingNotifier](/jaskie/PlayoutAutomation/wiki/Plugin-02.-NowPlayingNotifier)  
