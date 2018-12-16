@@ -6,7 +6,7 @@ The plugin has no visual representation, it just works as background service.
 The plugin consists of two files: `TVPlay\Plugins\TAS.Server.NowPlayingNotifier.dll` and its configuration `TVPlay\Configuration\NowPlayingNotifier.xml`.
 
 # Configuration
-All plugin configuration is in the [`TVPlay\Configuration\NowPlayingNotifier.xml`](/jaskie/PlayoutAutomation/blob/develop/TVPlay/Configuration/NowPlayingNotifier.xml) file.
+Whole plugin configuration is in the [`TVPlay\Configuration\NowPlayingNotifier.xml`](/jaskie/PlayoutAutomation/blob/develop/TVPlay/Configuration/NowPlayingNotifier.xml) file.
 The plugin will load for a running engine with the same name as specified in `EngineName` attribute of `NowPlayingNotifier` in the file. It has following properties:
 * CommandOnPlay - command that will load relevant Flash animation. The command will be completed with xml data containing current and/or next rundown items info according to plugin configuration in `<Data>` element. Note that the command does not contain CasparCG channel number, and layer is denoted using TVPlay's constant, (CG1-CG5). The load process will translate it to relevant channel-layer, according to TVPlay configuration.
 * MediaCategory - the [category](/jaskie/PlayoutAutomation/blob/develop/TAS.Common/Enums.cs#L246) that will trigger plugin command (other rundown item types will not load the command).
