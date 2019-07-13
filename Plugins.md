@@ -6,7 +6,7 @@ It allows basic CG elements to be inserted over channel's video. It includes sta
 * Parental - it's transferred directly from added media property,
 * Crawl - can be `Never`, for `Show` or `AllButCommercials`, it's configurable in TVPlay.Config.exe for engines.
 
-Detalied configuration and usage is described [here](/jaskie/PlayoutAutomation/wiki/Plugin01.-CgElementsController).
+Detalied configuration and usage is described [here](/jaskie/PlayoutAutomation/wiki/Plugin-01.-CgElementsController).
 
 # NowPlayingNotifier
 The plugin is able to load Caspar template (Flash animation) with particular item type and show graphic with current, next, and yet next event names.
