@@ -13,3 +13,5 @@
 + [CgElementsController](/jaskie/PlayoutAutomation/wiki/Plugin-01.-CgElementsController)  
 
 + [NowPlayingNotifier](/jaskie/PlayoutAutomation/wiki/Plugin-02.-NowPlayingNotifier)  
+
++ [Router](/jaskie/PlayoutAutomation/wiki/Plugin-03.-Router)  

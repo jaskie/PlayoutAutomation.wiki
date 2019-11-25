@@ -9,4 +9,6 @@ It allows basic CG elements to be inserted over channel's video. It includes sta
 Detalied configuration and usage is described [here](/jaskie/PlayoutAutomation/wiki/Plugin-01.-CgElementsController).
 
 # NowPlayingNotifier
-The plugin is able to load Caspar template (Flash animation) with particular item type and show graphic with current, next, and yet next event names.
+This plugin is able to load Caspar template (Flash animation) with particular item type and show graphic with current, next, and yet next event names.
+# Router
+Plugin allows Nevion and Blackmagic Design router control from TVPlay GUI. It allows to assign specified router input for each live event on rundown. Details and configuration is described [here](/jaskie/PlayoutAutomation/wiki/Plugin-03.-Router).
