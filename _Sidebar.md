@@ -1,17 +1,17 @@
 [**Home**](/jaskie/PlayoutAutomation/wiki)  
 
-+ [1. Concepts](/jaskie/PlayoutAutomation/wiki/1.-Concepts)  
++ [Concepts](Concepts)  
 
-+ [2. Installation](/jaskie/PlayoutAutomation/wiki/2.-Installation)  
++ [Installation](Installation)  
 
-+ [3. Configuration](/jaskie/PlayoutAutomation/wiki/3.-Configuration)  
++ [Configuration](Configuration)  
 
-+ [4. Redundancy](/jaskie/PlayoutAutomation/wiki/4.-Redundancy)  
++ [Redundancy](Redundancy)  
 
-[**Plugins**](/jaskie/PlayoutAutomation/wiki/Plugins)  
+[**Plugins**](Plugins)  
 
-+ [CgElementsController](/jaskie/PlayoutAutomation/wiki/CgElementsController)  
++ [CgElementsController](CgElementsController)  
 
-+ [NowPlayingNotifier](/jaskie/PlayoutAutomation/wiki/NowPlayingNotifier)  
++ [NowPlayingNotifier](NowPlayingNotifier)  
 
-+ [Router](/jaskie/PlayoutAutomation/wiki/Router)  
++ [Router](Router)  

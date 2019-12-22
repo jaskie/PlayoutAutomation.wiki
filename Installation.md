@@ -17,4 +17,4 @@ If not already installed, you can download it from [MS](https://support.microsof
 # Application package - download binaries
 Application binaries as well as CasparCG fork are available to download from [releases page here](https://github.com/jaskie/PlayoutAutomation/releases/latest). There is no installer currently, simply extract archive (using [7-zip](https://www.7-zip.org/)) to folder of your choice.
 
-After application is downloaded and dependencies installed, one can proceed to [configure](../wiki/3.-Configuration) it.
+After application is downloaded and dependencies installed, one can proceed to [configure](Configuration) it.

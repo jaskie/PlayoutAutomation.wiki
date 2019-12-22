@@ -27,10 +27,10 @@
 - preserving clip metadata
 
 # Table of contents
-* [Concepts](1.-Concepts) - introduction to system architecture and vocabulary used in the project.
-* [Installation](2.-Installation) - what is required to run application and how to get this.
-* [Configuration](3.-Configuration) - finally, how to make playout running.
-* [Redundancy](4.-Redundancy) - how to setup fully redundant, 24/7 operational system.
+* [Concepts](Concepts) - introduction to system architecture and vocabulary used in the project.
+* [Installation](Installation) - what is required to run application and how to get this.
+* [Configuration](Configuration) - finally, how to make playout running.
+* [Redundancy](Redundancy) - how to setup fully redundant, 24/7 operational system.
 
 [CasparCG]: http://www.casparcg.com
 [CasparCG fork]: https://github.com/jaskie/Server
