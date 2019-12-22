@@ -6,9 +6,9 @@ It allows basic CG elements to be inserted over channel's video. It includes sta
 * Parental - it's transferred directly from added media property,
 * Crawl - can be `Never`, for `Show` or `AllButCommercials`, it's configurable in TVPlay.Config.exe for engines.
 
-Detalied configuration and usage is described [here](/jaskie/PlayoutAutomation/wiki/_plugins/CgElementsController.md).
+Detalied configuration and usage is described [here](/jaskie/PlayoutAutomation/wiki/CgElementsController).
 
 # NowPlayingNotifier
-This plugin is able to load Caspar template (Flash animation) with particular item type and show graphic with current, next, and yet next event names. See its documentation [here](/jaskie/PlayoutAutomation/wiki/_plugins/CgElementsController.md).
+This plugin is able to load Caspar template (Flash animation) with particular item type and show graphic with current, next, and yet next event names. See its documentation [here](/jaskie/PlayoutAutomation/wiki/NowPlayingNotifier).
 # Router
-Plugin allows Nevion and Blackmagic Design router control from TVPlay GUI. It allows to assign specified router input for each live event on rundown. Details and configuration is described [here](/jaskie/PlayoutAutomation/wiki/_plugins/Router.md).
+Plugin allows Nevion and Blackmagic Design router control from TVPlay GUI. It allows to assign specified router input for each live event on rundown. Details and configuration is described [here](/jaskie/PlayoutAutomation/wiki/Router).
