@@ -8,6 +8,8 @@
 
 + [Redundancy](Redundancy)  
 
++ [FAQ](Faq)  
+
 [**Plugins**](Plugins)  
 
 + [CgElementsController](CgElementsController)  
