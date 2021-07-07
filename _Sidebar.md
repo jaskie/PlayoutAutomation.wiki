@@ -18,4 +18,4 @@
 
 + [Router](Router)  
 
-+ [XKeys XK-24, XK-12 Jog&Shuttle] (XKeys)
++ [XKeys XK-24, XK-12 Jog&Shuttle](XKeys)
