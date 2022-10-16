@@ -1,7 +1,8 @@
 # Description
-This plugin adds support for two XKeys controllers:
+This plugin adds support for following XKeys controllers:
 * [XK-12 Jog&Shuttle](https://xkeys.com/xk12jsh.html)
 * [XK-24](https://xkeys.com/xk24.html)
+* [XK-60](https://xkeys.com/xk60.html)
 
 The plugin configuration allows to assign user interface functions to specific keys.
 
