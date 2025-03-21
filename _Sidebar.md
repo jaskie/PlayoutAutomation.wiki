@@ -1,21 +1,23 @@
-[**Home**](/jaskie/PlayoutAutomation/wiki)  
+[**Home**](/jaskie/PlayoutAutomation/wiki)
 
-+ [Concepts](Concepts)  
++ [Concepts](Concepts)
 
-+ [Installation](Installation)  
++ [Installation](Installation)
 
-+ [Configuration](Configuration)  
++ [Configuration](Configuration)
 
-+ [Redundancy](Redundancy)  
++ [Redundancy](Redundancy)
 
-+ [FAQ](Faq)  
++ [FAQ](Faq)
 
-[**Plugins**](Plugins)  
+[**Plugins**](Plugins)
 
-+ [CgElementsController](CgElementsController)  
++ [CgElementsController](CgElementsController)
 
-+ [NowPlayingNotifier](NowPlayingNotifier)  
++ [NowPlayingNotifier](NowPlayingNotifier)
 
-+ [Router](Router)  
++ [Router](Router)
+
++ NEW [Blackmagic Design Atem](Atem)
 
 + [XKeys XK-24, XK-12 Jog&Shuttle](XKeys)
